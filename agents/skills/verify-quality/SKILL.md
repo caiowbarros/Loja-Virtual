@@ -5,7 +5,7 @@ description: Design and review meaningful e-store tests, assess coverage of chan
 
 # Verify quality
 
-Read `AGENTS.md`, the affected specialty specs, `pom.xml`, CI configuration, and relevant tests before choosing checks. Use the repository root for commands. For a documentation-only change, validate its links, examples, or skill structure as applicable; do not invent application tests that add no behavioral evidence.
+Read `AGENTS.md`, the affected specialty specs, `pom.xml`, `scripts/test.sh`, and relevant tests before choosing checks. Use the repository root for commands. For a documentation-only change, validate its links, examples, or skill structure as applicable; do not invent application tests that add no behavioral evidence.
 
 ## Decide what the tests must prove
 

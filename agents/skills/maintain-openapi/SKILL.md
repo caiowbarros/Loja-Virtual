@@ -27,7 +27,7 @@ Run the relevant checks:
 python -m pip install -r scripts/requirements.txt
 python scripts/validate_openapi.py
 python scripts/test_repository_contracts.py
-mvn test
+mvn -B clean verify
 ```
 
 Schema validation proves the document is valid, not that it matches runtime behavior. When a running application is available, load `/swagger/`, confirm schemas resolve, and exercise the changed operation with representative success, invalid-input, guest, owner, and administrator cases as applicable. Use disposable fixtures for mutating requests.

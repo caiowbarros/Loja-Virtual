@@ -2,6 +2,8 @@
 
 Use [WORK_LOG.md](WORK_LOG.md) for the latest verified checkpoint and exact resume commands. Check items only when their behavior has been demonstrated. Keep unavailable tooling and product decisions at the end; continue unblocked work first.
 
+How to read this file: `[x]` means the behavior was demonstrated by the evidence named in the item; `[ ]` means work remains. Tags such as "decision 1B" or "decision 14B" point to the project owner's product decisions. The decision log itself is not in this repository yet (see the open item in the last section); each cited spec states the resulting behavior. Test counts here are snapshots: the latest measured counts are in [WORK_LOG.md](WORK_LOG.md).
+
 ## Next implementation tasks
 
 - [x] Expand meaningful coverage of authorization branches and malformed controller input: every controller now has default tests for guest/owner/other-user/administrator behavior, POST-only changes, session-scoped identity, and safe error messages. This pass added cart rules, cart and product-administration actions, user service rules, and the account API listing. Default-suite coverage is reported in `WORK_LOG.md`; the data layer is covered by the MySQL profile instead of the default report. Further coverage is optional, not a defect backlog.
@@ -56,7 +58,7 @@ Use [WORK_LOG.md](WORK_LOG.md) for the latest verified checkpoint and exact resu
 - [x] Define verification for static/OpenAPI checks, MySQL migrations, default/MySQL/legacy tests, and browser demo-enabled/disabled journeys. The GitHub Actions workflow was removed at the user's request.
 - [x] Keep maintained Java/JSP/CSS/Python/specification files below 300 lines; split account styles by responsibility.
 - [x] Provide one-command `sh scripts/start.sh`, pinned MySQL/Flyway, persistent volumes, documented local reset, and synthetic local accounts.
-- [x] Monetary values use `BigDecimal` end to end in product, cart, sale, and filter DTOs. Prices round half-up to two decimal places before persistence, and the rounded value must fit `DECIMAL(11,2)` (decision 13B). Default suite: 107 tests pass with unit tests for rounding and bounds; the legacy MySQL money assertions have compiled but not run.
+- [x] Monetary values use `BigDecimal` end to end in product, cart, sale, and filter DTOs. Prices round half-up to two decimal places before persistence, and the rounded value must fit `DECIMAL(11,2)` (decision 13B). Unit tests cover rounding and bounds in the default suite (count snapshot at the time of this item; see WORK_LOG for the latest); the legacy MySQL money assertions have compiled but not run.
 - [x] Storefront paging shows 20 items by default and accepts an optional `pageSize` query value from 1 to 100; other values use the default (decision 9C). Unit-tested; the browser suite has not run.
 - [x] Passwords set on account creation or replacement must have at least 8 characters, with no other composition rules (decision 11A). Unit-tested; existing hashes are not re-checked.
 - [x] Production data starts fresh from versioned migrations; legacy or unknown databases are not adopted (decision 3A).
@@ -67,3 +69,4 @@ Use [WORK_LOG.md](WORK_LOG.md) for the latest verified checkpoint and exact resu
 
 - [x] Payment, delivery, and email integrations are generic by design (project owner: no real vendors; keep a path to production). The ports `IPaymentGateway`, `IDeliveryGateway`, and `IEmailSender` have demo adapters, and `docs/non-production-readiness.md` lists everything that must change before production. A contract test fails when an adapter is missing from that list.
 - [ ] Decide production deployment target (decision 12C: keep local-only for now). Still required: supported runtime lifecycle, observability, backups, secret management, and retention.
+- [ ] Publish the decision log (IDs such as 1B, 2A, 5C, 14B) as a file under `docs/`, so every "decision N" reference in this file and in `specs/` can be traced by someone outside the project.
