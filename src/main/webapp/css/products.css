@@ -1,0 +1,141 @@
+.products-main {
+    display: flex;
+}
+
+
+.products-filter {
+    width: 15%;
+    margin: 40px 20px 50px 15px;
+    position: fixed;
+}
+
+.products-item-filter {
+    border-bottom: 1px solid #E1E8EE;
+    padding: 10px 0px;
+}
+
+.products-item-filter p {
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.products-range {
+    display: flex;
+}
+
+.products-range input[type=number] {
+    border: none;
+    background-color: transparent;
+    pointer-events: none;
+}
+
+.products-item-filter input {
+    margin-bottom: 5px;
+    margin-right: 5px;
+}
+
+
+.products-page {
+    width: 80%;
+    margin: 100px 5% 50px 0px;
+    margin-left: 20%;
+}
+
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.products-item {
+    margin: 0px 15px 35px 15px;
+    border: 1px solid #E1E8EE;
+}
+
+.products-item:hover {
+    border: 1px solid black;
+}
+
+.products-item:hover .products-cart {
+    display: flex;
+}
+
+.products-item a {
+    text-decoration: none;
+    color: black;
+}
+
+.products-cart {
+    position: absolute;
+    background-color: black;
+    color: white;
+    padding: 12px;
+    justify-content: center;
+    width: 222.5px;
+    margin-top: 200px;
+    display: none;
+    margin-left: -1px;
+}
+
+.products-item a img {
+    width: 225px;
+    height: 225px;
+    margin: 10px;
+}
+
+.products-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+
+.products-details {
+    color: #666666;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+
+.products-price {
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+
+.products-unavailable {
+    margin: 0 5px 5px;
+    color: #b00020;
+    font-weight: bold;
+}
+
+
+.products-paging {
+    text-align: center;
+    margin-top: 50px;
+    margin-right: 6%;
+}
+
+.products-prev {
+    padding: 5px 10px;
+    background-color: #E1E8EE;
+    color: black;
+    border-radius: 50%;
+    -webkit-appearance: media-slider;
+    cursor: pointer;
+}
+
+.products-prev:hover {
+    background-color: #ddd;
+}
+
+.products-next {
+    padding: 5px 10px;
+    background-color: #E1E8EE;
+    color: black;
+    border-radius: 50%;
+    -webkit-appearance: media-slider;
+    cursor: pointer;
+}
+
+.products-next:hover {
+    background-color: #ddd;
+}

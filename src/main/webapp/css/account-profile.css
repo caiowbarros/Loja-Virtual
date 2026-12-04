@@ -1,0 +1,99 @@
+.orders-container {
+    border: 1px solid #BEBEBE;
+    margin: 35px 5%;
+    padding-bottom: 20px;
+}
+
+.order-history-title {
+    text-align-last: center;
+    margin-top: 25px;
+}
+
+
+.account-details-container {
+    width: 60%;
+    margin: 20px 20%;
+}
+
+.account-details-container h2 {
+    text-align-last: center;
+}
+
+
+.main-user-container {
+    width: 75%;
+    display: flex;
+    margin: 50px 12.5%;
+}
+
+.left-user-container {
+    width: 30%;
+    border-top: 1px solid #D4D4D4;
+    border-right: 1px solid #D4D4D4;
+}
+
+.left-row {
+    width: 100%;
+    border-bottom: 1px solid #D4D4D4;
+    padding: 15px 0px;
+}
+
+.left-row p {
+    padding-left: 5px;
+}
+
+.edit-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.edit-row a {
+    margin-right: 7.5px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #226EBB;
+}
+
+.edit-row a:hover {
+    color: #1f6fb5;
+}
+
+.right-user-container {
+    width: 70%;
+}
+
+.right-row {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.user-info {
+    border: 1px solid #D4D4D4;
+    width: 250px;
+    height: 200px;
+    display: table;
+    cursor: pointer;
+    margin-bottom: 12.5px;
+}
+
+.user-info:hover {
+    border-color: black;
+}
+
+.user-info-middle {
+    text-align: center;
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.user-info-middle i {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.user-info-middle button {
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
